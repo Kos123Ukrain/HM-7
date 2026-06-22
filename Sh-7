@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index.html</title>
+</head>
+<body>
+    <h1>Добро пожаловать</h1>
+    <p>В мой проект</p>
+<ol>
+  <li value="6">Перший пункт (Мої улюблені звірі)</li>
+  <li>Другий пункт (кіт)</li>
+  <li>Третій пункт (кролик)</li>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT0t9aFR26JS2IH0nBMuydeqqyPEBd58HxN9NMJlW6YFJEo0t-wAIKUd0&s" alt="Улюблений звір">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcY-FAgE8pJzzyXMeHWwkxVN23xGv8J0Zs2VeGUnO7TeKJ9-IZgpGbvW8&s"
+   alt="мої улюблені звірі">
+</body>
+</html>
